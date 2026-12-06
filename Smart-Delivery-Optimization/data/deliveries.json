@@ -1,0 +1,33 @@
+{
+  "warehouse": "W",
+  "deliveries": [
+    {
+      "delivery_id": "ORD101",
+      "destination": "C",
+      "priority": "High",
+      "deadline": "2026-12-04 12:00",
+      "status": "Pending"
+    },
+    {
+      "delivery_id": "ORD102",
+      "destination": "D",
+      "priority": "Medium",
+      "deadline": "2026-12-04 14:00",
+      "status": "Pending"
+    },
+    {
+      "delivery_id": "ORD103",
+      "destination": "F",
+      "priority": "Low",
+      "deadline": "2026-12-04 18:00",
+      "status": "Pending"
+    },
+    {
+      "delivery_id": "ORD104",
+      "destination": "B",
+      "priority": "High",
+      "deadline": "2026-12-04 11:00",
+      "status": "Pending"
+    }
+  ]
+}

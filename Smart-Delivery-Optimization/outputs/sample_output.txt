@@ -1,0 +1,17 @@
+SAMPLE EXECUTION TRACE
+======================
+Shortest route W -> C: W -> A -> C
+Total distance: 7.00 km
+
+Greedy delivery schedule:
+1. ORD104 -> B | W -> B | 6.00 km
+2. ORD101 -> C | B -> C | 2.00 km
+3. ORD102 -> D | C -> D | 4.00 km
+4. ORD103 -> F | D -> E -> F | 7.00 km
+Total planned distance: 19.00 km
+
+Benchmark results (3-run average):
+10 vertices, 29 edges: 0.00001840 seconds
+100 vertices, 299 edges: 0.00006708 seconds
+500 vertices, 1499 edges: 0.00133960 seconds
+1000 vertices, 2999 edges: 0.00203818 seconds
